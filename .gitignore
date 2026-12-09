@@ -1,0 +1,8 @@
+.venv/
+node_modules/
+work/
+out/
+planet/
+.env
+__pycache__/
+frontend/dist/

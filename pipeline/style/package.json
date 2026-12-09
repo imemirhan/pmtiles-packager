@@ -1,0 +1,9 @@
+{
+  "name": "pmtiles-packager-style",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@maplibre/maplibre-gl-style-spec": "26.4.4",
+    "@protomaps/basemaps": "5.7.2"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "region": { "bbox": [5.73, 49.44, 6.53, 50.19] },
+  "zoom": { "min": 5, "max": 13, "sourceMax": 10 },
+  "themes": ["light", "dark"],
+  "languages": ["en"],
+  "layers": {
+    "landuse": ["forest", "wood", "park", "nature_reserve", "national_park", "scrub", "grassland", "grass"],
+    "pois": "none",
+    "buildings": "none"
+  },
+  "tolerancePx": 0.5
+}

@@ -1,0 +1,6 @@
+boto3==1.44.19
+fastapi==0.165.1
+httpx==0.29.0
+redis==8.2.0
+rq==3.0.1
+uvicorn==0.55.0
